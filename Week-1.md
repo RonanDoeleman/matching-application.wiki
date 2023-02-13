@@ -1,5 +1,3 @@
-# Week 1:
-
 Opdrachten gemaakt van github en artikelen gelezen.
 
 ## Terminal Oefening
