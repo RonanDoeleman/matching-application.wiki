@@ -1,4 +1,4 @@
-## Hier wordt alles gedocumenteerd omtrend het vak backend.
+## Hier wordt alles gedocumenteerd omtrend Project Tech.
 
 ## Inhoud
 
