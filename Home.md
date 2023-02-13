@@ -2,6 +2,8 @@ Welcome to the matching-application wiki!
 
 In deze wiki hou ik alles bij omtrend de voorgang van de matching applicatie.
 
+[Project Tech](https://github.com/RonanDoeleman/matching-application/wiki/Project-Tech)
+
 Week 1:
 Opdrachten gemaakt van github en artikelen gelezen.
 
