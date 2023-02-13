@@ -8,7 +8,7 @@ In deze wiki hou ik alles bij omtrend de voorgang van de matching applicatie.
 
 [Backend](https://github.com/RonanDoeleman/matching-application/wiki/Backend)
 
-[Frontend]
+[Frontend](https://github.com/RonanDoeleman/matching-application/wiki/Frontend)
 
 
 
