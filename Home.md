@@ -13,7 +13,8 @@ Opdrachten gemaakt van github en artikelen gelezen.
 
 Requirement list:
 
-![Uploading Screenshot 2023-02-13 at 12.51.09.png…]()
+<img width="491" alt="Screenshot 2023-02-13 at 12 53 09" src="https://user-images.githubusercontent.com/56078226/218450999-fa8de22c-8fd1-4a31-9900-c027b93148c4.png">
+
 
 
 
