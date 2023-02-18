@@ -3,7 +3,22 @@
 Write about your ideas and concepts you have come up with for the matching application.
 
 - Did you look at other matching applications for ideas?
+
+** De meest bekende matching applicatie is Tinder. Zij gebruiken een matching feature waarin jij mensen kan liken die jij interresant vind. Als deze mensen jou ook liken dan heb je een match! Vervolgens kan jij met diegene chatten om af te spreken. Je moet hiervoor een account aanmaken met foto's van jezelf, en een korte biografie met persoonlijke informatie. Je kan tegenwoordig ook je favoriete muziek toevoegen zodat andere gelijk kunnen zien of zij dezelfde smaak hebben.
+
+Turn up is een andere dating app waarbij je gematcht wordt op basis van muzieksmaak. Hierbij kan je artiesten & nummers toevoegen om te kijken of jij matcht met iemand met hetzelfde muziekprofiel. Je kan zelfs mensen zoeken om mee naar festivals te gaan. Dit concept wil ik ook gebruiken in mijn matching-applicatie. 
+
 - What features do other matching applications have?
+
+Andere features die er bestaan zijn:
+- Inloggen
+- Profiel Aanmaken
+- Foto's uploaden
+- Filteren op hobby's en dergelijke
+- Muzieksmaak
+- Geolocatie
+- Blind test om muziek te raden
+
 
 Methods that can be used for research:
 * https://cmdmethods.nl/cards/library/benchmark-creation
