@@ -6,11 +6,7 @@ You'll probably want to turn your screens into a wireflow to get a feel for the 
 
 **Wireframes**
 
-<img src="https://www.dropbox.com/s/anwc2gjzuxiyrrb/IMG_0746%203.heic?dl=0"
-     alt="Wireframes"
-     style="float: left; margin-right: 10px;" />
-
-[<img src="http://www.google.com.au/images/nav_logo7.png">](http://google.com.au/)
+[<img src="https://www.dropbox.com/s/anwc2gjzuxiyrrb/IMG_0746%203.heic?dl=0">](https://www.dropbox.com/s/anwc2gjzuxiyrrb/IMG_0746%203.heic?dl=0)
 
 
 Methods that can be used for research:
