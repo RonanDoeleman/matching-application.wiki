@@ -4,6 +4,12 @@ Create a wireframe (lo-fi/high-fi) to sketch out how your interface should look.
 
 You'll probably want to turn your screens into a wireflow to get a feel for the flow of the application and how a user navigates your features and parts of your application.
 
+**Wireframes**
+
+<img src="https://www.dropbox.com/s/anwc2gjzuxiyrrb/IMG_0746%203.heic?dl=0"
+     alt="Wireframes"
+     style="float: left; margin-right: 10px;" />
+
 Methods that can be used for research:
 * https://cmdmethods.nl/cards/workshop/sketching
 * https://cmdmethods.nl/cards/stepping-stones/design-specification
