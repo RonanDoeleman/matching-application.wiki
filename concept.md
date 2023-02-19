@@ -12,6 +12,8 @@ Turn up is een andere dating app waarbij je gematcht wordt op basis van muzieksm
 
 Andere features die er bestaan zijn:
 - Inloggen
+- Geolocatie
+- Matching alogritme
 - Profiel Aanmaken
 - Foto's uploaden
 - Filteren op hobby's en dergelijke
