@@ -12,7 +12,7 @@ Write ~5 (or more) Job Stories (to generate ideas) and pick one to continue work
 
 5. Wanneer ik uit ga in een ander land samen met vrienden, wil ik connecten met andere groepen vrienden om samen uit te gaan. Zo leer je binnen no-time andere mensen kennen en hoef je dit niet in je eentje te doen.
 
-## Uiteindelijk heb ik gekozen voor de matching applicatie op basis van muzieksmaak. Omdat dit het dicht bij mijn interesse ligt en ik dit probleem vaker heb horen voorkomen. Want festivals zijn leuk, maar samen is het nog leuker.
+*Uiteindelijk heb ik gekozen voor de matching applicatie op basis van muzieksmaak. Omdat dit het dicht bij mijn interesse ligt en ik dit probleem vaker heb horen voorkomen. Want festivals zijn leuk, maar samen is het nog leuker.*
 
 Methods that can be used for research:
 * https://jtbd.info/replacing-the-user-story-with-the-job-story-af7cdee10c27
