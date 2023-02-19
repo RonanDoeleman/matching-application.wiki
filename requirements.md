@@ -7,6 +7,7 @@ Split up your Job Stories in clear technical requirements and create a full requ
 - Matching Algoritme
 - Connect Socials
 - Geolocatie
+- Filteren
 - Profiel personaliseren
 - Uitgebreide muziekprofiel
 - Swipen
