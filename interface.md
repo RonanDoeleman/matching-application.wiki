@@ -10,6 +10,9 @@ You'll probably want to turn your screens into a wireflow to get a feel for the 
      alt="Wireframes"
      style="float: left; margin-right: 10px;" />
 
+[<img src="http://www.google.com.au/images/nav_logo7.png">](http://google.com.au/)
+
+
 Methods that can be used for research:
 * https://cmdmethods.nl/cards/workshop/sketching
 * https://cmdmethods.nl/cards/stepping-stones/design-specification
