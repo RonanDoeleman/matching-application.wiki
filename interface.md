@@ -8,6 +8,9 @@ You'll probably want to turn your screens into a wireflow to get a feel for the 
 
 [<img src="https://www.dropbox.com/s/x71fev54nkvd6l9/IMG_0746_3.jpg?dl=0">](https://www.dropbox.com/s/x71fev54nkvd6l9/IMG_0746_3.jpg?dl=0)
 
+![wireframes](https://www.dropbox.com/s/x71fev54nkvd6l9/IMG_0746_3.jpg?dl=0 "Wireframe")
+
+
 
 Methods that can be used for research:
 * https://cmdmethods.nl/cards/workshop/sketching
