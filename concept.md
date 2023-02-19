@@ -19,6 +19,8 @@ Andere features die er bestaan zijn:
 - Geolocatie
 - Blind test om muziek te raden
 
+Turn up lijkt het meest op de applicatie die ik wil gaan maken omdat er gematcht wordt op basis van muzieksmaak. De reviews van de app zijn alleen niet mals. Veel mensen zeggen dat het idee heel goed is maar de uitvoering matig. Zoals chats die random verwijderen, matches die verdwijnen en dat je niet terug kan gaan als je per ongeluk iemand naar de verkeerde kant hebt geswiped. En zo is er nog een hele lijst aan functionaliteiten die niet goed werken. Dit wil ik in mijn applicatie uiteraard zo goed mogelijk verbeteren.
+
 
 Methods that can be used for research:
 * https://cmdmethods.nl/cards/library/benchmark-creation
