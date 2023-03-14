@@ -14,5 +14,4 @@ Write ~5 (or more) Job Stories (to generate ideas) and pick one to continue work
 
 *Uiteindelijk heb ik gekozen voor de matching applicatie op basis van muzieksmaak. Omdat dit het dicht bij mijn interesse ligt en ik dit probleem vaker heb horen voorkomen. Want festivals zijn leuk, maar samen is het nog leuker.*
 
-Methods that can be used for research:
-* https://jtbd.info/replacing-the-user-story-with-the-job-story-af7cdee10c27
+

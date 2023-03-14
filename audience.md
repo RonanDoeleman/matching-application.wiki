@@ -29,8 +29,3 @@ Buiten de muziek om natuurlijk zijn de voornaamste redenen om naar festivals te 
 - Date of vriendschappelijk aan kunnen geven
 - Uitgebreid muziekprofiel
 - Chatfunctie
-
-Methods that can be used for research:
-* https://cmdmethods.nl/cards/stepping-stones/empathy-map
-* https://cmdmethods.nl/cards/field/interview
-* https://cmdmethods.nl/cards/field/focus-group

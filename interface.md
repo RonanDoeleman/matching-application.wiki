@@ -9,6 +9,3 @@ You'll probably want to turn your screens into a wireflow to get a feel for the 
 ![Wireframes](https://user-images.githubusercontent.com/56078226/225057998-3482d9b6-f331-4853-9415-1cf5bc7161ff.jpg)
 
 
-Methods that can be used for research:
-* https://cmdmethods.nl/cards/workshop/sketching
-* https://cmdmethods.nl/cards/stepping-stones/design-specification
