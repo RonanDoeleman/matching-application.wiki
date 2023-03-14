@@ -29,4 +29,4 @@ Een aantal commands die ik vaker gebruikt heb zijn:
 
 # Bronnen
 * https://www.geeksforgeeks.org/difference-between-cli-and-gui/
-* https://www.techtarget.com/searchwindowsserver/definition/command-line-interface-CLI#:~:text=A%20command%2Dline%20interface%20(CLI)%20is%20a%20text%2D,interfaces%20and%20character%20user%20interfaces.
+* https://www.techtarget.com/searchwindowsserver/definition/command-line-interface-CLI#:~:text=A%20command%2Dline%20interface%20(CLI)%20is%20a%20text%2D,interfaces%20and%20character%20user%20interfaces

@@ -15,3 +15,6 @@ Qua snelheid is EJS ook veel sneller dan Handlebars, namelijk 4258 Requests per 
 2. Voeg EJS toe 
 
 `app.set("view engine", "ejs")`
+
+# Bronnen
+* https://www.codementor.io/@kishandevaliya/why-use-ejs-template-engine-with-expressjs-instead-of-handlebars-15tc0hiefq
