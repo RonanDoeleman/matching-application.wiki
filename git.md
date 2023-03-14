@@ -13,7 +13,7 @@ Nieuwe code toevoegen aan de applicatie doe je gemakkelijk in 4 stappen. Ik gebr
 
 Na deze 4 stappen staat de nieuwste versie van je code op github en kunnen andere devolopers waar je mee samenwerkt deze versie ook gebruiken. Zo is je hele team weer up-to-date!
 
-[<img src="https://www.dropbox.com/s/0j5buag8tpk02uf/distributed.png?dl=0">](https://www.dropbox.com/s/0j5buag8tpk02uf/distributed.png?dl=0)
+[](https://www.dropbox.com/s/0j5buag8tpk02uf/distributed.png?dl=0)
 
 # Hoe gebruik ik github?
 
