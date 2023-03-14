@@ -13,13 +13,13 @@ Nieuwe code toevoegen aan de applicatie doe je gemakkelijk in 4 stappen. Ik gebr
 
 Na deze 4 stappen staat de nieuwste versie van je code op github en kunnen andere devolopers waar je mee samenwerkt deze versie ook gebruiken. Zo is je hele team weer up-to-date!
 
-![Test image](https://git-scm.com/book/en/v2/images/distributed.png)
+![Image Version Control](https://git-scm.com/book/en/v2/images/distributed.png)
 
 # Hoe gebruik ik github?
 
 Ik zelf heb eerst geëxperimenteerd met de commandline. Zelf had ik hier nog nooit echt mee gewerkt. Ik vond het iets te robotachtig aanvoelen dus uiteindelijk heb ik de ingebouwde versie van Visual Studio Code gebruikt. Deze ziet er zo uit:
 
-![img src="](Screenshot 2023-03-14 at 16.18.14.png)
+![Image Visual Studio Code](https://previews.dropbox.com/p/thumb/AB1udJoQh647ohoPwtzH8J0A4qP8gk72lIFwp0WGK9RfnjuAcQ8_22mn3VS7Y7iHfXY3pXn3hqUutPl7N1VZE7INtwXq0RbA56r9jIP-rE1kUuN1MJUpC1MS6WOJR0hDYx0f3Y49xAQkz2_KgeC26LLkv3esuG8Sttl7JZv_JO_TLkukYDwmZXmnbNlqxPJMA00WTOsW4e8fu8WmiRhBkydlOaa6ih0NjI1YaKT6i6BY9A_gC4ZG5F2Isb2Pg1WlULPrEP7_OH7DK-3HXOALOQ9SSVXwDznJNgGHXmg2JwfJM01ekpuiT1xSTDR2dp7xsRu9spV8sbTAdpNgZ0sqfIDx6P7bsO62awceDTYdPOGfxB_pnBUoY9B4CD5JzT_PsCkMkI9VdbcbFR8PD0Tif_Pa/p.png)
 
 Elke keer als ik begon met coderen pullde ik mijn repository naar Visual Studio Code. Zo had ik de laatste versie. Na het toevoegen/wijzigen van code maakte ik een commit aan, typte een commit message met de veranderingen. En vervolgens pushde ik mijn code naar github zelf.
 
