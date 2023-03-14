@@ -4,7 +4,7 @@
 
 Een command line interface (CLI) is een op tekst gebaseerde methode voor interactie met een computerprogramma of besturingssysteem. Je kan hiermee communiceren op basis van commands. Het is een alternatief voor de graphical user interface (GUI) wat meer visueel aantrekkelijk is. Met een CLI kunnen gebruikers specifieke commando's invoeren om taken of bewerkingen uit te voeren. Dit wordt meestal gebruikt door Developers en systeembeheerders vanwege het snelle en efficiënte werk ervan. 
 
-Vaak associëren "normale" mensen de terminal met hackers, want het kan er erg intimiderend uit zien als je niet weet wat je aan het doen bent of het voor het eerst ziet. Als je onerveraren bent en bepaalde commando's intypt, zoals "Sudo rm -rf /" dan kan je zelfs alle data op je hele computer wissen, oppassen dus!
+Vaak associëren "normale" mensen de terminal met hackers, want het kan er erg intimiderend uit zien als je niet weet wat je aan het doen bent of het voor het eerst ziet. Als je onerveraren bent en niet weet welke commando's intypt, zoals "Sudo rm -rf /" dan kan je zelfs alle data op je hele computer wissen, oppassen dus! Maar na verloop van tijd valt het eigenlijk best wel mee, net zoals alle andere dingen, hoe vaker je het doet, hoe makkelijker het wordt.
 
 ![CLI vs GUI](https://cdn.educba.com/academy/wp-content/uploads/2019/07/GUI-vs-CLI.jpg)
 
