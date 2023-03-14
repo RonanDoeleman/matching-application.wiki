@@ -12,7 +12,7 @@ Hieronder zijn een aantal voordelen opgesomd:
 4. Veiligere code
 5. Het leert (met name) nieuwe Developers over code kwaliteit.
 
-
+<img width="844" alt="Screenshot 2023-03-14 at 18 16 00" src="https://user-images.githubusercontent.com/56078226/225089061-5bbfd826-9d9a-4911-8a32-975757a42cd5.png">
 
 Hierboven is een voorbeeld van een Linter. Je ziet dat hij aangeeft dat ik removeMatchButton heb aangemaakt maar hem nergens vervolgens niet gebruik. 
 
