@@ -14,5 +14,19 @@ Ik heb de ingebouwde CLI van Visual Studio Code gebruikt, dit omdat ik het handi
 
 <img width="809" alt="Screenshot 2023-03-14 at 19 52 19" src="https://user-images.githubusercontent.com/56078226/225108661-d01b0456-cad8-43e6-99d9-1b95ad40098d.png">
 
+Een aantal commands die ik vaker gebruikt heb zijn:
 
+* cd - change directory
+* cd Dekstop - change directory to Desktop
+* ls - list overview files
+* git add
+* git pull
+* git init
+* git push
+* npm start
+* npm install <npm pakket>
+* npm uninstall <npm pakket>
 
+# Bronnen
+* https://www.geeksforgeeks.org/difference-between-cli-and-gui/
+* https://www.techtarget.com/searchwindowsserver/definition/command-line-interface-CLI#:~:text=A%20command%2Dline%20interface%20(CLI)%20is%20a%20text%2D,interfaces%20and%20character%20user%20interfaces.
