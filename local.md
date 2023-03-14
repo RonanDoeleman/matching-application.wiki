@@ -1,6 +1,6 @@
 # Code Editors
 
-# Wat is een code editor?
+## Wat is een code editor?
 
 Een code editor is als het ware een programma op je computer waarin je als Developer je code schrijft om applicaties en websites te bouwen. Hierin kan je de code schrijven en bewerken. Code editors zoals Visual Studio Code bevatten oneindig veel plugins en handigheidjes wat het code schrijven makkelijker maakt. Denk hierbij aan formatters, linters, thema's en fonts, ingebouwde terminal, ingebouwde versiebeheer, en ga zo maar verder. Vroeger werd code geschreven in text editors zoals Notepad en TextEdit. Deze programma's waren echt de meest basic versie van code schrijven vergeleken met de code editors van nu. Je had niet al die fancy plugins en kleurtjes die je nu helpen met allerlei dingen. 
 
