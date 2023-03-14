@@ -19,7 +19,8 @@ Na deze 4 stappen staat de nieuwste versie van je code op github en kunnen ander
 
 Ik zelf heb eerst geëxperimenteerd met de commandline. Zelf had ik hier nog nooit echt mee gewerkt. Ik vond het iets te robotachtig aanvoelen dus uiteindelijk heb ik de ingebouwde versie van Visual Studio Code gebruikt. Deze ziet er zo uit:
 
-![Image Visual Studio Code](https://www.dropbox.com/s/fh7vvnolnicrw2b/Screenshot%202023-03-14%20at%2016.18.14.jpg?dl=0)
+<img width="363" alt="Screenshot 2023-03-14 at 16 18 14" src="https://user-images.githubusercontent.com/56078226/225056727-3801a591-40db-49fb-a2a6-fb78fe6f1323.png">
+)
 
 Elke keer als ik begon met coderen pullde ik mijn repository naar Visual Studio Code. Zo had ik de laatste versie. Na het toevoegen/wijzigen van code maakte ik een commit aan, typte een commit message met de veranderingen. En vervolgens pushde ik mijn code naar github zelf.
 
