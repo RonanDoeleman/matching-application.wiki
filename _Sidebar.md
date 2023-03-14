@@ -1,4 +1,4 @@
-## Concept
+## Concept 🎯
 * [Ideas & Concept](https://github.com/RonanDoeleman/matching-application/wiki/concept)
 * [Target Audience](https://github.com/RonanDoeleman/matching-application/wiki/audience)
 * [Job Stories](https://github.com/RonanDoeleman/matching-application/wiki/story)
@@ -6,18 +6,18 @@
 * [Design & Styling](https://github.com/RonanDoeleman/matching-application/wiki/design)
 * [Interface](https://github.com/RonanDoeleman/matching-application/wiki/interface)
 
-## Configuration
+## Configuration ⚙️
 * [Version Control](https://github.com/RonanDoeleman/matching-application/wiki/git)
 * [Code Editors](https://github.com/RonanDoeleman/matching-application/wiki/local)
 * [Linters and Formatters](https://github.com/RonanDoeleman/matching-application/wiki/linters)
 * [Deployment](https://github.com/RonanDoeleman/matching-application/wiki/deployment)
 
-## Server-side
+## Server-side 👾
 * [Templating engine](https://github.com/RonanDoeleman/matching-application/wiki/templating)
 * [Application structure](https://github.com/RonanDoeleman/matching-application/wiki/structure)
 * [Database structure](https://github.com/RonanDoeleman/matching-application/wiki/database)
 
-## Client-side
+## Client-side 💻
 * [Progressive Enhancement](https://github.com/RonanDoeleman/matching-application/wiki/enhancement)
 * [API's research](https://github.com/RonanDoeleman/matching-application/wiki/api)
 * [Client-side Component](https://github.com/RonanDoeleman/matching-application/wiki/component)
