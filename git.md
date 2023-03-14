@@ -13,13 +13,13 @@ Nieuwe code toevoegen aan de applicatie doe je gemakkelijk in 4 stappen. Ik gebr
 
 Na deze 4 stappen staat de nieuwste versie van je code op github en kunnen andere devolopers waar je mee samenwerkt deze versie ook gebruiken. Zo is je hele team weer up-to-date!
 
-[](https://www.dropbox.com/s/0j5buag8tpk02uf/distributed.png?dl=0)
+![Test image](https://www.dropbox.com/s/0j5buag8tpk02uf/distributed.png?dl=0)
 
 # Hoe gebruik ik github?
 
 Ik zelf heb eerst geëxperimenteerd met de commandline. Zelf had ik hier nog nooit echt mee gewerkt. Ik vond het iets te robotachtig aanvoelen dus uiteindelijk heb ik de ingebouwde versie van Visual Studio Code gebruikt. Deze ziet er zo uit:
 
-[<img src="Screenshot 2023-03-14 at 16.18.14">](https://www.dropbox.com/s/2kp6c2dzmcjat9x/Screenshot%202023-03-14%20at%2016.18.14.png?dl=0)
+![<img src="Screenshot 2023-03-14 at 16.18.14">](https://www.dropbox.com/s/2kp6c2dzmcjat9x/Screenshot%202023-03-14%20at%2016.18.14.png?dl=0)
 
 Elke keer als ik begon met coderen pullde ik mijn repository naar Visual Studio Code. Zo had ik de laatste versie. Na het toevoegen/wijzigen van code maakte ik een commit aan, typte een commit message met de veranderingen. En vervolgens pushde ik mijn code naar github zelf.
 
