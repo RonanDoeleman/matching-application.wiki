@@ -31,4 +31,3 @@ Bij mij staat ESLint standaard aan in Visual Studio Code. Je kan hem ook handmat
 # Bronnen
 * https://eslint.org/docs/latest/use/getting-started
 * https://medium.com/@ryconoclast/why-you-should-use-a-code-formatter-4f02dd40db14
-* 
