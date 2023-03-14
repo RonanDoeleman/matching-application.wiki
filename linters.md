@@ -1,8 +1,29 @@
-# Linters
+# Linters & Formatters
 
-Write about how you implemented linters and how you researched them.
+## Wat is een Linter?
 
-* What linters did you research and why did you chose a specific linter to install into your project?
-* What formatters did you research and why did you chose a specific linter to install into your project?
-* How are your linters and formatters being used? Through NPM run script? With an extension in your code editor?
-* How did you configure the linters and what rules are you using?
+Een linter is een statische code-anlyseer tool die fouten, bugs, opmaakfouten en foutieve constructies kan markeren in jouw code. Dit is super handig voor het vinden van de oorzaak waarom jouw code soms niet werkt. Ook is het een manier waardoor, als je het goed insteld, het lijkt alsof een applicatie is geschreven door één persoon. Dit zorgt ervoor dat het netjes en overzichtelijk blijft en bugs en errors sneller opgelost kunnen worden. Linters werken automatisch dus als het eenmaal is ingesteld, helpt hij je altijd. Zelf heb ik ESLint gebruikt omdat dit de meest bekende is van allemaal. Je kan hem volledig naar eigen wens instellen zodat hij je alleen wijst op bepaalde dingen, maar voor mij waren de standaard instellingen genoeg.
+
+Hieronder zijn een aantal voordelen opgesomd:
+
+1. Minder fouten in productie
+2. Leesbare en consistente code
+3. Objectieve meting van de code kwaliteit
+4. Veiligere code
+5. Het leert (met name) nieuwe Developers over code kwaliteit.
+
+
+
+Hierboven is een voorbeeld van een Linter. Je ziet dat hij aangeeft dat ik removeMatchButton heb aangemaakt maar hem nergens vervolgens niet gebruik. 
+
+## Wat is een Formatter?
+
+Als je code schrijft moet je op veel dingen letten, zoals spaties, indenten, tabs, semi-columns ; en ga zo maar door. Een formatter helpt je om je code consistent en overzichtelijk te maken. Zo is het fijner om in de omgeving te werken en is het makkelijker om fouten te vinden. Zelf heb ik als formatter standaard 'Beautify' gebruikt.
+
+## Hoe gebruik ik het?
+
+Bij mij staat ESLint standaard aan in Visual Studio Code. Je kan hem ook handmatig installeren, dit doe je zo.
+
+1. npm install eslint --save-dev
+2. ./node_modules/.bin/eslint --init
+3. ./node_modules/.bin/eslint/jouwbestand.js
