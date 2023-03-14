@@ -17,7 +17,7 @@ Elke code editor heeft weer zijn eigen voor- en nadelen.
 
 Zelf gebruik ik Visual Studio Code omdat dat werd aangeraden door school. Eerlijk gezegd heb ik ook geen andere editor geprobeerd. Maar ik zou niets anders willen dan Visual Studio Code. Omdat de mogelijkheden ontelbaar zijn en elke editor in essentie dezelfde dingen kan. Wat ik fijn vind aan VSC is dat je in één scherm teglijkertijd een editor hebt, je terminal hebt en een ingebouwde versie beheer hebt voor github. Eigenlijk is dat alles wat je nodig hebt. 
 
-Het is nu ook dat ik gewend ben aan VSC dat ik niet een andere hoef te hebben. Als je bijvoorbeeld een andere taal wil schrijven zoals React, dan kan dit gemakkelijk door een plugin te installeren van de marketplace. Als je een andere thema wil kan je kiezen uit 1000+ verschillende. Kortom VSC werkt super fijn.
+Het is nu ook dat ik gewend ben aan VSC dat ik niet een andere hoef te hebben. Als je bijvoorbeeld een andere taal wil schrijven zoals React, dan kan dit gemakkelijk door een plugin te installeren van de marketplace. Als je een andere thema wil kan je kiezen uit 1000+ verschillende. Kortom VSC werkt super fijn. Zo ziet mijn VSC eruit: 
 
 ## Thema
 
@@ -25,14 +25,9 @@ Als thema gebruik ik de standaard Dark+ theme. Deze werkt voor mij goed omdat ik
 
 <img width="212" alt="Screenshot 2023-03-14 at 17 23 48" src="https://user-images.githubusercontent.com/56078226/225071539-678e8479-15d9-43cd-9e8f-cfaf6a1a895a.png">
 
-Write about your local development set-up.
+## Extensions
 
-* What code editor do you use and why? Tried any different editor?
-* What themes and fonts are you using and why?
-* Do you use any specific extensions that you find handy?
-* Did you tweak your settings.json in your code editor do enable / disable features?
-* Do you have any custom dotfiles?
-* Did you change your CLI (shell), change your prompt, create aliases?
+Verder gebruik ik nodemon om het automatisch restarten van de server mogelijk te maken. Dit is super handig aangezien ik eerst in de terminal elke keer de terminal "killde" om hem vervolgens weer op te starten met node server.js. Deze extensie maakt het checken van voortgang een stuk gemakkelijker!
 
 # Bronnen
 * https://www.hostinger.com/tutorials/best-code-editors#:~:text=Code%20editors%20are%20tools%20typically,Windows%20and%20TextEdit%20on%20Mac.
