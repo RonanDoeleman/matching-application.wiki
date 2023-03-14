@@ -15,6 +15,14 @@ Elke code editor heeft weer zijn eigen voor- en nadelen.
 
 # Welke code editor gebruik ik?
 
+Zelf gebruik ik Visual Studio Code omdat dat werd aangeraden door school. Eerlijk gezegd heb ik ook geen andere editor geprobeerd. Maar ik zou niets anders willen dan Visual Studio Code. Omdat de mogelijkheden ontelbaar zijn en elke editor in essentie dezelfde dingen kan. Wat ik fijn vind aan VSC is dat je in één scherm teglijkertijd een editor hebt, je terminal hebt en een ingebouwde versie beheer hebt voor github. Eigenlijk is dat alles wat je nodig hebt. 
+
+Het is nu ook dat ik gewend ben aan VSC dat ik niet een andere hoef te hebben. Als je bijvoorbeeld een andere taal wil schrijven zoals React, dan kan dit gemakkelijk door een plugin te installeren van de marketplace. Als je een andere thema wil kan je kiezen uit 1000+ verschillende. Kortom VSC werkt super fijn.
+
+## Thema
+
+Als thema gebruik ik de standaard Dark+ theme. Deze werkt voor mij goed omdat ik het contrast fijn vind tussen alle kleuren. Het straalt rust uit. Ook heb ik geprobeerd om met een licht thema te werken maar na verloop van tijd gaan mijn ogen pijn doen van de witte achtergrond. Verder heb ik een Material Icon Design plugin geinstalleerd die elke map en bestand een goed onderscheidende look geeft.
+
 Write about your local development set-up.
 
 * What code editor do you use and why? Tried any different editor?
