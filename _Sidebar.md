@@ -8,7 +8,7 @@
 
 ## Configuration
 * [Version Control](https://github.com/RonanDoeleman/matching-application/wiki/git)
-* [Local Dev Environment](https://github.com/RonanDoeleman/matching-application/wiki/local)
+* [Code Editors](https://github.com/RonanDoeleman/matching-application/wiki/local)
 * [Linters and Standards](https://github.com/RonanDoeleman/matching-application/wiki/linters)
 * [Deployment](https://github.com/RonanDoeleman/matching-application/wiki/deployment)
 
