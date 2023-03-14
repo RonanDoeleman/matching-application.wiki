@@ -12,3 +12,9 @@ Dit zijn een aantal voordelen van Mongoose:
 4. Makkelijk te integreren met Node.js frameworks en libraries
 
 Ik vond de syntax van het schrijven van Mongoose erg fijn werken. Ik had het gevoel dat ik mijn data makkelijk kon managen op een gestructureerde en consistente manier. Wel moet ik zeggen dat natuurlijk nu alleen mijn data heb gebruikt uit de database. Later bij het teamproject moeten we veel meer data gaan ophalen uit verschillende collecties en die vorm geven. Maar ik denk dat de Schema's hierbij goed gaan helpen.
+
+In principe helpt Mongoose alleen met het makkelijker begrijpen van MongoDB en het schrijven hiervan. En omdat we in dit project alleen gaan werken met Node.js en MongoDB leek het mij een goede en fijne manier.
+
+# Bronnen
+* https://mongoosejs.com/docs/guide.html
+* https://www.mongodb.com/developer/languages/javascript/mongoose-versus-nodejs-driver/
