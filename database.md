@@ -35,3 +35,8 @@ MongoDB:
 matchSchema:
 
 ![Screenshot 2023-03-14 at 21 18 25](https://user-images.githubusercontent.com/56078226/225126954-def7e4cd-718d-4514-8059-3f420e1dcc00.png)
+
+Output:
+
+![Screenshot 2023-03-14 at 21 21 56](https://user-images.githubusercontent.com/56078226/225127383-95d8f87e-c195-4414-8b21-269a9f32178c.png)
+
