@@ -22,7 +22,7 @@
 * [API's research](https://github.com/RonanDoeleman/matching-application/wiki/api)
 * [Client-side Component](https://github.com/RonanDoeleman/matching-application/wiki/component)
 
-## Meta 
+## Meta 📚
 * [Feedback](https://github.com/RonanDoeleman/matching-application/wiki/feedback)
 * [Process](https://github.com/RonanDoeleman/matching-application/wiki/process)
 * [Resources](https://github.com/RonanDoeleman/matching-application/wiki/resources)
