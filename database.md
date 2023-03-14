@@ -18,7 +18,6 @@ Vervolgens heb ik ge-hard-code dat alle potentiële matches mij hebben geliked m
 
 Structuur: 
 
-`
 `id: Number `
 `image: String `
 `name: String `
@@ -28,11 +27,8 @@ Structuur:
 `favfestivals: [String] `
 `bio: String `
 `matches: [Number] `
-`
 
-* What data types are you using based on your input fields?
-* How did you structure your database (datamodel)?
-* What does the document structure look like in MongoDB?
-* Did you use multiple collections?
+MongoDB
 
-It can be helpful to visualize the database with diagrams or screenshots of your cluster.
+matchSchema
+
