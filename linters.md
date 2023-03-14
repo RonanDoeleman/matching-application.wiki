@@ -27,3 +27,8 @@ Bij mij staat ESLint standaard aan in Visual Studio Code. Je kan hem ook handmat
 1. npm install eslint --save-dev
 2. ./node_modules/.bin/eslint --init
 3. ./node_modules/.bin/eslint/jouwbestand.js
+
+# Bronnen
+* https://eslint.org/docs/latest/use/getting-started
+* https://medium.com/@ryconoclast/why-you-should-use-a-code-formatter-4f02dd40db14
+* 
