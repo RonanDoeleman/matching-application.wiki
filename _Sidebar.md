@@ -5,6 +5,7 @@
 * [Requirements](https://github.com/RonanDoeleman/matching-application/wiki/requirements)
 * [Design & Styling](https://github.com/RonanDoeleman/matching-application/wiki/design)
 * [Interface](https://github.com/RonanDoeleman/matching-application/wiki/interface)
+* [Persona](https://github.com/RonanDoeleman/matching-application/wiki/persona)
 
 ## Configuration ⚙️
 * [Version Control](https://github.com/RonanDoeleman/matching-application/wiki/git)
