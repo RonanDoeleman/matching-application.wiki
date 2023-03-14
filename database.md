@@ -14,7 +14,7 @@ Ik heb daarna een cluster aangemaakt, en daarin een database aangemaakt genaamd 
 * bio
 * Matches 
 
-Vervolgens heb ik ge-hard-code dat alle potentiële matches mij hebben geliked met 'hasLiked: true'. Zo kan ik zelf uitkiezen welke personen bij mij passen en ik als een match zie.
+Vervolgens heb ik ge-hard-code dat alle potentiële matches mij hebben geliked met 'hasLiked: true'. Zo kan ik zelf uitkiezen welke personen bij mij passen en welke ik als een match zie.
 
 Structuur: 
 
@@ -28,7 +28,10 @@ Structuur:
 `bio: String `
 `matches: [Number] `
 
-MongoDB
+MongoDB:
 
-matchSchema
+![Screenshot 2023-03-14 at 21 19 04](https://user-images.githubusercontent.com/56078226/225126921-14555503-e0b8-4fe0-8d91-4fc378bd625c.png)
 
+matchSchema:
+
+![Screenshot 2023-03-14 at 21 18 25](https://user-images.githubusercontent.com/56078226/225126954-def7e4cd-718d-4514-8059-3f420e1dcc00.png)
