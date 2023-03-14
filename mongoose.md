@@ -1,9 +1,14 @@
 # Mongoose
 
-Ik heb de package mongoose gebruikt voor mijn Object Data Modeling (ODM). Dit is een library voor MongoDB wat ik een overzichterlijke manier vond om mijn data in te delen. Mongoose werkt met Schema's dit is een overzichtelijke manier om de data uit de database vorm te geven. Elk Schema is gelinkt met een MongoDB collectie, in mijn geval de collectie 'MatchesData'. Hierin kan je de vorm van de documenten in database bepalen. Dat ziet er ongeveer zo uit:
+Ik heb de package mongoose gebruikt voor mijn Object Data Modeling (ODM). Dit is een library voor MongoDB wat ik een overzichterlijke manier vond om mijn data in te delen. Mongoose werkt met Schema's dit is een overzichtelijke manier om de data uit de database vorm te geven. Elk Schema is gelinkt met een MongoDB collectie, in mijn geval de collectie 'MatchesData'. Hierin kan je de vorm van de documenten in database bepalen. Dat ziet er zo uit:
 
 ![Screenshot 2023-03-14 at 21 18 25](https://user-images.githubusercontent.com/56078226/225133523-06d056af-b884-48ff-afac-5a819a494bda.png)
 
 Dit zijn een aantal voordelen van Mongoose:
 
-1. Makkelijkere 
+1. Makkelijkere data management (goed en overzichtelijk te organiseren)
+2. Je kan data uit verschillende collecties gemakkelijk samenvoegen
+3. Veel flexibiliteit bij de interactie van de data (van simpel tot complexe query's)
+4. Makkelijk te integreren met Node.js frameworks en libraries
+
+Ik vond de syntax van het schrijven van Mongoose erg fijn werken. Ik had het gevoel dat ik mijn data makkelijk kon managen op een gestructureerde en consistente manier. Wel moet ik zeggen dat natuurlijk nu alleen mijn data heb gebruikt uit de database. Later bij het teamproject moeten we veel meer data gaan ophalen uit verschillende collecties en die vorm geven. Maar ik denk dat de Schema's hierbij goed gaan helpen.
