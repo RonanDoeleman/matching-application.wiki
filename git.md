@@ -1,5 +1,6 @@
 # Version Control
 
+Version Control is als het waren een systeem voor het beheren van verschillende versies code over tijd. Je begrijpt natuurlijk wel
 Write about how you version control your application.
 
 * Do you use different branches for different features?
