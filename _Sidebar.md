@@ -9,7 +9,7 @@
 ## Configuration
 * [Version Control](https://github.com/RonanDoeleman/matching-application/wiki/git)
 * [Code Editors](https://github.com/RonanDoeleman/matching-application/wiki/local)
-* [Linters and Standards](https://github.com/RonanDoeleman/matching-application/wiki/linters)
+* [Linters and Formatters](https://github.com/RonanDoeleman/matching-application/wiki/linters)
 * [Deployment](https://github.com/RonanDoeleman/matching-application/wiki/deployment)
 
 ## Server-side
