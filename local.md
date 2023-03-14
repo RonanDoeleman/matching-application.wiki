@@ -33,3 +33,4 @@ Verder gebruik ik nodemon om het automatisch restarten van de server mogelijk te
 
 # Bronnen
 * https://www.hostinger.com/tutorials/best-code-editors#:~:text=Code%20editors%20are%20tools%20typically,Windows%20and%20TextEdit%20on%20Mac.
+* https://wearebrain.com/blog/software-development/5-best-code-editors-on-the-market/
