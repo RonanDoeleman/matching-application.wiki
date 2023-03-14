@@ -13,7 +13,7 @@ De meest gebruikte code editors zijn:
 
 Elke code editor heeft weer zijn eigen voor- en nadelen.
 
-# Welke code editor gebruik ik?
+## Welke code editor gebruik ik?
 
 Zelf gebruik ik Visual Studio Code omdat dat werd aangeraden door school. Eerlijk gezegd heb ik ook geen andere editor geprobeerd. Maar ik zou niets anders willen dan Visual Studio Code. Omdat de mogelijkheden ontelbaar zijn en elke editor in essentie dezelfde dingen kan. Wat ik fijn vind aan VSC is dat je in één scherm teglijkertijd een editor hebt, je terminal hebt en een ingebouwde versie beheer hebt voor github. Eigenlijk is dat alles wat je nodig hebt. 
 
