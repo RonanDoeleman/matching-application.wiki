@@ -4,3 +4,6 @@ Progressive enhancement is een web development strategie waarbij je de website o
 
 Door progressive enhancement toe te passen kunnen developers websites bouwen die toegankelijk en bruikbaar zijn voor iedereen, maar ook geavanceerde functies toe te voegen voor gebruikers met betere mogelijkheden. 
 
+Deze taart is een mooie metafoor voor het begrip:
+
+![Screenshot 2023-03-14 at 21 31 10](https://user-images.githubusercontent.com/56078226/225130081-a7daf294-e8e8-4b1a-bba4-432a8085672f.png)
