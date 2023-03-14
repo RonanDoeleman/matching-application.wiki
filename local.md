@@ -23,7 +23,7 @@ Het is nu ook dat ik gewend ben aan VSC dat ik niet een andere hoef te hebben. A
 
 Als thema gebruik ik de standaard Dark+ theme. Deze werkt voor mij goed omdat ik het contrast fijn vind tussen alle kleuren. Het straalt rust uit. Ook heb ik geprobeerd om met een licht thema te werken maar na verloop van tijd gaan mijn ogen pijn doen van de witte achtergrond. Verder heb ik een Material Icon Design plugin geinstalleerd die elke map en bestand een goed onderscheidende look geeft.
 
-<img width="312" alt="Screenshot 2023-03-14 at 17 23 48" src="https://user-images.githubusercontent.com/56078226/225071539-678e8479-15d9-43cd-9e8f-cfaf6a1a895a.png">
+<img width="212" alt="Screenshot 2023-03-14 at 17 23 48" src="https://user-images.githubusercontent.com/56078226/225071539-678e8479-15d9-43cd-9e8f-cfaf6a1a895a.png">
 
 Write about your local development set-up.
 
