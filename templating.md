@@ -10,4 +10,8 @@ Qua snelheid is EJS ook veel sneller dan Handlebars, namelijk 4258 Requests per 
 
 1. Installeer EJS
 
+`npm install ejs@3.1.6`
+
 2. Voeg EJS toe 
+
+`app.set("view engine", "ejs")`
