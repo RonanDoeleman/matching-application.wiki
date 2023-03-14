@@ -17,6 +17,7 @@
 * [Templating engine](https://github.com/RonanDoeleman/matching-application/wiki/templating)
 * [Application structure](https://github.com/RonanDoeleman/matching-application/wiki/structure)
 * [Database structure](https://github.com/RonanDoeleman/matching-application/wiki/database)
+* [Mongoose](https://github.com/RonanDoeleman/matching-application/wiki/mongoose)
 
 ## Client-side 💻
 * [Progressive Enhancement](https://github.com/RonanDoeleman/matching-application/wiki/enhancement)
