@@ -1,6 +1,9 @@
 # Application Structure
 
-Write about how you structured your server and the client / server flow.
+## Hoe ziet de flow eruit? 
+
+## Routing
+
 
 * How does the client / server flow work in your application?
 * What data gets send form the client to the server? 
