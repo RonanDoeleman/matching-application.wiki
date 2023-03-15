@@ -7,6 +7,9 @@
 ## Fonts
 
 Om ervoor te zorgen dat de app voor iedereen toegankelijk is heb ik voor de fonts gekozen die standaard zijn. Namelijk:
-Verdana, Geneva, Tahoma, sans-serif. Deze fonts zorgen ook voor een goede fallback zodat de gebruikerservaring altijd hetzelfde blijft!
+
+`Verdana, Geneva, Tahoma, sans-serif.`
+
+Deze fonts zorgen ook voor een goede fallback zodat de gebruikerservaring altijd hetzelfde blijft!
 
 
