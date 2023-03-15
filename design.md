@@ -17,10 +17,8 @@ Om ervoor te zorgen dat mijn applicatie makkelijk toegankelijk is heb ik hem res
 
 Zie hieronder een pagina als voorbeeld:
 
-![Screenshot 2023-03-15 at 20 56 15](https://user-images.githubusercontent.com/56078226/225427768-54ffc7a7-5563-4872-9481-b6886ec26476.png)
-![Screenshot 2023-03-15 at 20 56 05](https://user-images.githubusercontent.com/56078226/225427772-1d1d6fe3-435d-4f53-88de-4a1d15e60855.png)
-
-
+![Screenshot 2023-03-15 at 21 36 05](https://user-images.githubusercontent.com/56078226/225435986-7b355ddf-c2ed-4b54-b836-3a0c050a00d6.png)
+![Screenshot 2023-03-15 at 21 35 55](https://user-images.githubusercontent.com/56078226/225435990-adef9ff2-37b8-4042-9c8b-cfb3cbe4ddb7.png)
 
 ![additionalphotos](https://user-images.githubusercontent.com/56078226/225426958-0f1d2a45-6446-4447-ba28-0a80b02c8456.png)
 
