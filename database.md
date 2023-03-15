@@ -9,10 +9,12 @@ Ik heb daarna een cluster aangemaakt, en daarin een database aangemaakt genaamd 
 * name
 * location
 * age
-* genres 
+* favgenres 
+* favtracks
 * favfestivals 
 * bio
 * Matches 
+* Dislikes
 
 Vervolgens heb ik ge-hard-code dat alle potentiële matches mij hebben geliked met 'hasLiked: true'. Zo kan ik zelf uitkiezen welke personen bij mij passen en welke ik als een match zie.
 
@@ -23,20 +25,22 @@ Structuur:
 `name: String `
 `location: String `
 `age: String `
-`genres: [String] `
+`favgenres: [String] `
+`favtrack: String `
 `favfestivals: [String] `
 `bio: String `
 `matches: [Number] `
+`dislikes: [Number] `
 
 MongoDB:
 
-![Screenshot 2023-03-14 at 21 19 04](https://user-images.githubusercontent.com/56078226/225126921-14555503-e0b8-4fe0-8d91-4fc378bd625c.png)
+<img width="692" alt="Screenshot 2023-03-15 at 19 59 11" src="https://user-images.githubusercontent.com/56078226/225415323-61200afb-eecd-472c-86a2-aaf97570ebd5.png">
 
 matchSchema:
 
-![Screenshot 2023-03-14 at 21 18 25](https://user-images.githubusercontent.com/56078226/225126954-def7e4cd-718d-4514-8059-3f420e1dcc00.png)
+<img width="718" alt="Screenshot 2023-03-15 at 19 59 33" src="https://user-images.githubusercontent.com/56078226/225415366-e9a4d4b6-4f7b-4d3e-b8a0-29d7af280143.png">
 
 Output:
 
-![Screenshot 2023-03-14 at 21 21 56](https://user-images.githubusercontent.com/56078226/225127383-95d8f87e-c195-4414-8b21-269a9f32178c.png)
+![Screenshot 2023-03-15 at 19 57 49](https://user-images.githubusercontent.com/56078226/225415399-a5af34b6-2323-47b3-b337-85b972853410.png)
 
