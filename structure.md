@@ -8,7 +8,9 @@ Om de applicatie overzichtelijk te houden is het belangrijk om een goede structu
 
 <img width="260" alt="Screenshot 2023-03-15 at 20 15 29" src="https://user-images.githubusercontent.com/56078226/225418882-c6125d33-a81a-4712-929b-c1bd76f3c2c7.png">
 
-Je ziet hierboven dat ik de server.js zo clean mogelijk heb proberen te houden. De javascript wordt geschreven in de de "routes" map onder de desbetreffende pagina naam. Zo is alle javascript voor de matches pagina geschreven in matches.js, en alle javascript voor de profile pagina in profile.js. Deze overzichtelijke routing voorkomt dat als je eenmaal veel code hebt je het overzicht gaat verliezen. De routing in mijn server.js file ziet er als volgt uit:
+Je ziet hierboven dat ik de server.js zo clean mogelijk heb proberen te houden. De javascript wordt geschreven in de de "routes" map onder de desbetreffende pagina naam. Zo is alle javascript voor de matches pagina geschreven in matches.js, en alle javascript voor de profile pagina in profile.js. 
+
+Deze overzichtelijke routing voorkomt dat als je eenmaal veel code hebt je het overzicht gaat verliezen. De routing in mijn server.js file ziet er als volgt uit:
 
 
 * How does the client / server flow work in your application?
