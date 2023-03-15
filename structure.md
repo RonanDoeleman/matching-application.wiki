@@ -2,6 +2,10 @@
 
 ## Hoe ziet de flow eruit? 
 
+## Data flow
+
+De data die naar de server wordt gestuurd is het liken van een potentiële match. Deze wordt in de database onder de array naam "matches" gezet van het gebruikersprofiel. Potentiële matches die ik een dislike geef, worden in een andere array gezet genaamd "dislikes". Zo weet de server welke profielen wel of niet bij mij passen. 
+
 ## Routing
 
 Om de applicatie overzichtelijk te houden is het belangrijk om een goede structuur te gebruiken. Dit zorgt ervoor dat je code overzichtelijk blijft en goed weet waar je welke data moet ophalen. Mijn Routing structuur ziet er als volgt uit.
@@ -12,7 +16,7 @@ Je ziet hierboven dat ik de server.js zo clean mogelijk heb proberen te houden. 
 
 Deze overzichtelijke routing voorkomt dat als je eenmaal veel code hebt je het overzicht gaat verliezen. De routing in mijn server.js file ziet er als volgt uit:
 
-<img width="710" alt="Screenshot 2023-03-15 at 20 20 01" src="https://user-images.githubusercontent.com/56078226/225420136-6344bc8b-5493-4d24-bad1-69055d3e7027.png">
+<img width="610" alt="Screenshot 2023-03-15 at 20 20 01" src="https://user-images.githubusercontent.com/56078226/225420136-6344bc8b-5493-4d24-bad1-69055d3e7027.png">
 
 * How does the client / server flow work in your application?
 * What data gets send form the client to the server? 
