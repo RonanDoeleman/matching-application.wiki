@@ -6,15 +6,14 @@
 
 ## Fonts
 
-Om ervoor te zorgen dat de app voor iedereen toegankelijk is heb ik voor de fonts gekozen die standaard zijn. Namelijk:
+Ik heb gekozen voor de font "neuzeit-grotesk" ik vindt deze stijl mooi en passend voor mijn applicatie.
+Om ervoor te zorgen dat de app voor iedereen toegankelijk is heb ik voor een aantal fallback-fonts gekozen. De font structuur ziet er nu zo uit: 
 
-`Verdana, Geneva, Tahoma, sans-serif.`
-
-Deze fonts zorgen ook voor een goede fallback zodat de gebruikerservaring altijd hetzelfde blijft!
+`neuzeit-grotesk, Verdana, Geneva, Tahoma, sans-serif.`
 
 ## Responsive
 
-Om ervoor te zorgen dat mijn applicatie makkelijk toegankelijk is heb ik hem responsive gemaakt met @media query's. Bij een formaat van `min-width: 600px;` wordt de opmaak van de applicatie gemaakt op desktop formaat. En onder de `min-width: 600px;` wordt hij mobile-friendly. 
+Om ervoor te zorgen dat mijn applicatie makkelijk toegankelijk is heb ik hem responsive gemaakt met @media query's. Bij een formaat van `min-width: 650px;` wordt de opmaak van de applicatie gemaakt op desktop formaat. En onder de `min-width: 650px;` wordt hij mobile-friendly. 
 
 Zie hieronder een pagina als voorbeeld:
 
