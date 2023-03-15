@@ -9,10 +9,8 @@ Split up your Job Stories in clear technical requirements and create a full requ
 - Geolocatie
 - Filteren
 - Profiel personaliseren
-- Uitgebreide muziekprofiel
-- Swipen
-- Matches Zoeken
+- Liken/Disliken
+- Matches overzicht
 - Chatten
-- Notificaties
 
 
