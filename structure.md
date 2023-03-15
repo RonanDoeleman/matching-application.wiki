@@ -1,10 +1,8 @@
 # Application Structure
 
-## Hoe ziet de flow eruit? 
-
 ## Data flow
 
-De data die naar de server wordt gestuurd is het liken van een potentiële match. Deze wordt in de database onder de array naam "matches" gezet van het gebruikersprofiel. Potentiële matches die ik een dislike geef, worden in een andere array gezet genaamd "dislikes". Zo weet de server welke profielen wel of niet bij mij passen. 
+De data die naar de server wordt gestuurd is het liken van een potentiële match. Deze wordt in de database onder de array naam "matches" gezet van het gebruikersprofiel. Potentiële matches die ik een dislike geef, worden in een andere array gezet genaamd "dislikes". Zo weet de server welke profielen wel of niet met mij matchen. De profielen die ik een dislike gegeven heb komen nu ook niet meer terug in de client-side.
 
 ## Routing
 
