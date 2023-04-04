@@ -17,14 +17,14 @@ Voor mijn eigen applicatie heb ik gebruik gemaakt van de Web Audio Api om gebrui
 Zo kunnen zij het volume aanpassen, kiezen of zij het door de linker- of rechterspeaker willen horen en de afspeelsnelheid kunnen aanpassen. Wanneer iemand niet toegang heeft tot javascript bijvoorbeeld als zij een oudere versie van de webbrowser gebruiken, kunnen zij nogsteeds het nummer afspelen, alleen deze gebruikers kunnen niet de audio manipuleren.
 
 # Hoe ziet het eruit?
-* HTML Toegevoegd
+* HTML toegevoegd
 
 <img width="699" alt="Screenshot 2023-04-05 at 00 03 03" src="https://user-images.githubusercontent.com/56078226/229933195-3c487d2b-80c8-4d26-bfb4-7ce1e685637b.png">
 
-* CSS Toegevoegd
+* CSS toegevoegd
 
 <img width="575" alt="Screenshot 2023-04-05 at 00 03 29" src="https://user-images.githubusercontent.com/56078226/229933232-84a9ac96-a103-4b5d-a4f7-c44a97de9007.png">
 
-* Javascript Toegevoegd
+* Javascript toegevoegd
 
 <img width="774" alt="Screenshot 2023-04-05 at 00 03 37" src="https://user-images.githubusercontent.com/56078226/229933260-ea734735-4896-4193-95c4-df21d6e8b386.png">
