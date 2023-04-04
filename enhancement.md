@@ -15,3 +15,10 @@ Voor mijn eigen applicatie heb ik gebruik gemaakt van de Web Audio Api om gebrui
 ![Screenshot 2023-04-04 at 23 22 10](https://user-images.githubusercontent.com/56078226/229926412-f7846804-c48f-4e42-bac6-28bc1b922bbe.png)
 
 Zo kunnen zij het volume aanpassen, kiezen of zij het door de linker- of rechterspeaker willen horen en de afspeelsnelheid kunnen aanpassen. Wanneer iemand niet toegang heeft tot javascript bijvoorbeeld als zij een oudere versie van de webbrowser gebruiken, kunnen zij nogsteeds het nummer afspelen, alleen deze gebruikers kunnen niet de audio manipuleren.
+
+# Hoe ziet het eruit?
+* HTML
+
+* CSS
+
+* Javascript
