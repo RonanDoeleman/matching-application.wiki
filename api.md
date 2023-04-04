@@ -8,6 +8,8 @@ Deze API paste goed bij mijn concept omdat ik voor elke gebruiker een favoriete 
 # Waar liep ik tegen aan?
 De documentatie op de website was redelijk straight forward. Alleen zoals bij veel dingen met javascript loop je al snel tegen dingen aan. één van die dingen was dat chrome tegenwoordig Audio Context blokkeerd. Omdat sommige (spam) websites vaak ongewild gelijk audio gaan afspelen zonder dat de gebruiker enige interactie met de website heeft gehad. Dat is deze error:
 
+![Screenshot 2023-04-04 at 23 33 45](https://user-images.githubusercontent.com/56078226/229930710-a0496a51-7dc2-4fe0-895e-4a131c104a2a.png)
+
 Dit betekend dus dat de gebruiker eerst een gesture moet uitvoeren voordat de audio wordt afgespeeld. Zoals op een play-button gebruiken. Het lukte daarom bij mij eerst niet om de audio te manipuleren omdat ik geen Audio Context kon aanmaken.
 
 # Hoe werkt de API?
@@ -37,6 +39,8 @@ manipuleer de sound door bijvoorbeeld het geluid harder te maken met:
 `const gainNode = audioContext.createGain();`
 
 Visualisatie:
+
+![Screenshot 2023-04-04 at 23 49 37](https://user-images.githubusercontent.com/56078226/229930736-ea444874-b9dd-44cb-af8e-1c914d6f259f.png)
 
 
 # Bronnen
