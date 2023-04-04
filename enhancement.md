@@ -7,3 +7,9 @@ Door progressive enhancement toe te passen kunnen developers websites bouwen die
 Deze taart is een mooie metafoor voor het begrip:
 
 ![Screenshot 2023-03-14 at 21 31 10](https://user-images.githubusercontent.com/56078226/225130081-a7daf294-e8e8-4b1a-bba4-432a8085672f.png)
+
+# Mijn Progressive Enhancement
+
+Voor mijn eigen applicatie heb ik gebruik gemaakt van de Web Audio Api om gebruikers die toegang hebben tot javascript extra functies te geven. Met deze client-side javascript heb ik ervoor gezorgd dat gebruikers het nummer wat toegevoegd is aan mijn profiel kunnen "manipuleren". 
+
+Zo kunnen zij het volume aanpassen, kiezen of zij het door de linker- of rechterspeaker willen horen en de afspeelsnelheid kunnen aanpassen. Wanneer iemand niet toegang heeft tot javascript bijvoorbeeld als zij een oudere versie van de webbrowser gebruiken, kunnen zij nogsteeds het nummer afspelen, alleen deze gebruikers kunnen niet de audio manipuleren.
