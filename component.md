@@ -1,6 +1,32 @@
 # Client-side Component
 
-Explain how your client-side progressive enhancement works. 
+Explain how your client-side progressive enhancement works.
+Mijn client-side progressive enhancement geeft gebruikers met toegang tot javascript extra mogelijkheden. Zo kunnen zij met behulp van een 
+interface de audio file op de profielpagina manipuleren.
+
+## Javascript
+
+- Audio afspelen
+`Funcion play`
+</br>
+
+- Audio pauzeren
+`Funcion pause`
+</br>
+
+- Audio langzamer afspelen
+`Funcion setPlaySpeedSlow`
+</br>
+
+- Audio normaal afspelen
+`Funcion setPlaySpeedNormal`
+</br>
+
+- Audio sneller afspelen
+`Funcion setPlaySpeedFast`
+</br>
+
+## Interface
 
 * What client-side JavaScript are you using? Explain your code.
 * What features of ES6 are you using? 
