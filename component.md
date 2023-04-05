@@ -24,7 +24,7 @@ Mijn client-side javascript/progressive enhancement geeft gebruikers met toegang
 `Function setPlaySpeedFast()`
 </br>
 
-![Screenshot 2023-04-05 at 15 27 03](https://user-images.githubusercontent.com/56078226/230096038-87b8f6e8-4dee-442d-959e-efc3c6b4e3b0.png)
+<img width="573" alt="Screenshot 2023-04-05 at 17 22 43" src="https://user-images.githubusercontent.com/56078226/230127772-f12c1757-c884-41bd-a018-fef0369b3628.png">
 
 ## Audio Manipulatie
 - Volume Regelaar
