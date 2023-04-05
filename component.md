@@ -30,6 +30,8 @@ interface de audio file op de profielpagina manipuleren.
 
 ## Interface
 
+![Screenshot 2023-04-04 at 23 22 10](https://user-images.githubusercontent.com/56078226/230096239-be7f2abe-fb1c-47ad-97bf-d4da2d65886e.png)
+
 * What client-side JavaScript are you using? Explain your code.
 * What features of ES6 are you using? 
 * What did you enhance with CSS?
