@@ -7,23 +7,23 @@ interface de audio file op de profielpagina manipuleren.
 ## Javascript
 
 - Audio afspelen
-`Funcion play`
+`Function play`
 </br>
 
 - Audio pauzeren
-`Funcion pause`
+`Function pause`
 </br>
 
 - Audio langzamer afspelen
-`Funcion setPlaySpeedSlow`
+`Function setPlaySpeedSlow`
 </br>
 
 - Audio normaal afspelen
-`Funcion setPlaySpeedNormal`
+`Function setPlaySpeedNormal`
 </br>
 
 - Audio sneller afspelen
-`Funcion setPlaySpeedFast`
+`Function setPlaySpeedFast`
 </br>
 
 ## Interface
