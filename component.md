@@ -26,6 +26,8 @@ interface de audio file op de profielpagina manipuleren.
 `Function setPlaySpeedFast()`
 </br>
 
+![Screenshot 2023-04-05 at 15 27 03](https://user-images.githubusercontent.com/56078226/230096038-87b8f6e8-4dee-442d-959e-efc3c6b4e3b0.png)
+
 ## Interface
 
 * What client-side JavaScript are you using? Explain your code.
