@@ -5,8 +5,13 @@ Ik vond het eerst lastig om te bepalen wat nou een goede api zou zijn om te impl
 
 Deze API paste goed bij mijn concept omdat ik voor elke gebruiker een favoriete nummer heb toegevoegd aan zijn/haar profiel. Voor het gebruikersprofiel op de profielpagina heb ik vervolgens de API toegepast zodat je de audio kan manipuleren van het favoriete nummer.
 
+# Spotify API
+Een andere API die ik zou kunnen gaan gebruiken is de Spotify API. Alleen vielen de functionaliteiten tegen. Je kan namelijk geen nummers uit de api data halen omdat deze niet public zijn. Wel kan je een Spotify account connecten zodat deze zichtbaar zou zijn voor andere gebruikers. Via hier konden zij dan door navigeren naar de Spotify website zelf en het profiel kunnen bekijken en zien waar hun potentiële match naar luisterd. 
+
+Uiteindelijk heb toch gekozen om de Web Audio API te gebruiken.
+
 # Waar liep ik tegen aan?
-De documentatie op de website was redelijk straight forward. Alleen zoals bij veel dingen met javascript loop je al snel tegen dingen aan. één van die dingen was dat chrome tegenwoordig Audio Context blokkeerd. Omdat sommige (spam) websites vaak ongewild gelijk audio gaan afspelen zonder dat de gebruiker enige interactie met de website heeft gehad. Dat is deze error:
+De documentatie op de website was redelijk straight forward. Alleen zoals bij veel dingen met javascript loop je al snel tegen dingen aan. één van die dingen was dat chrome tegenwoordig Audio Context blokeerd. Omdat sommige (spam) websites vaak ongewild gelijk audio gaan afspelen zonder dat de gebruiker enige interactie met de website heeft gehad. Dat is deze error:
 
 ![Screenshot 2023-04-04 at 23 33 45](https://user-images.githubusercontent.com/56078226/229930710-a0496a51-7dc2-4fe0-895e-4a131c104a2a.png)
 
