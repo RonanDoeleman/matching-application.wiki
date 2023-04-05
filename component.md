@@ -1,8 +1,6 @@
 # Client-side Component
 
-Explain how your client-side progressive enhancement works.
-Mijn client-side progressive enhancement geeft gebruikers met toegang tot javascript extra mogelijkheden. Zo kunnen zij met behulp van een 
-interface de audio file op de profielpagina manipuleren.
+Mijn client-side javascript/progressive enhancement geeft gebruikers met toegang tot javascript extra mogelijkheden. Zo kunnen zij met behulp van een interface de audio file op de profielpagina manipuleren. Natuurlijk moeten gebruikers met een verouderde versie van een browser, of met een langzame internetverbinding ook gebruik kunnen maken van de applicatie. Daarom zijn de key-features op deze pagina vrijwel altijd beschikbaar om iedereen een fijne gebruikerservaring te geven.  
 
 ## Javascript
 
