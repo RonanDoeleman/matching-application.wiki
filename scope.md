@@ -17,3 +17,7 @@ Hier zie je dat als je `let` gebruikt je één globale variabele hebt `human` en
 Hier zie je dat de de globale variabele `var species = human` wordt overschreden en je dezelfde output krijgt. 
 
 ![Screenshot 2023-04-05 at 17 10 49](https://user-images.githubusercontent.com/56078226/230125033-b2161f5c-5acc-4075-8659-bb79beca4704.png)
+
+# Bronnen
+* https://www.digitalocean.com/community/tutorials/understanding-variables-scope-hoisting-in-javascript
+* https://www.w3schools.com/js/js_scope.asp#:~:text=Scope%20determines%20the%20accessibility%20of,different%20parts%20of%20the%20code.
