@@ -22,6 +22,7 @@
 ## Client-side 💻
 * [Progressive Enhancement](https://github.com/RonanDoeleman/matching-application/wiki/enhancement)
 * [Hoisting](https://github.com/RonanDoeleman/matching-application/wiki/hoisting)
+* [Scope](https://github.com/RonanDoeleman/matching-application/wiki/scope)
 * [API's research](https://github.com/RonanDoeleman/matching-application/wiki/api)
 * [Client-side Component](https://github.com/RonanDoeleman/matching-application/wiki/component)
 
