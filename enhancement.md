@@ -29,3 +29,7 @@ Zo kunnen zij het volume aanpassen, kiezen of zij het door de linker- of rechter
 * Javascript toegevoegd
 </br>
 <img width="774" alt="Screenshot 2023-04-05 at 00 03 37" src="https://user-images.githubusercontent.com/56078226/229933260-ea734735-4896-4193-95c4-df21d6e8b386.png">
+
+# Bronnen
+* https://developer.mozilla.org/en-US/docs/Glossary/Progressive_Enhancement
+* https://www.smashingmagazine.com/2009/04/progressive-enhancement-what-it-is-and-how-to-use-it/
