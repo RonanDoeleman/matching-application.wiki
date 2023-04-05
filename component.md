@@ -43,8 +43,18 @@ interface de audio file op de profielpagina manipuleren.
 
 ![Screenshot 2023-04-04 at 23 22 10](https://user-images.githubusercontent.com/56078226/230096239-be7f2abe-fb1c-47ad-97bf-d4da2d65886e.png)
 
-* What client-side JavaScript are you using? Explain your code.
-* What features of ES6 are you using? 
-* What did you enhance with CSS?
-* What is the fallback when JavaScript is not being used?
-* How is browser support? Does the feature work in all browsers?
+## Javascript Niet Beschikbaar?
+Als javascript niet beschikbaar is voor een gebruiker dan kan hij nog steeds de favoriete track beluisteren met de geïntegreerde interface van chrome. De interface in de screenshot hierboven is dan niet meer bruikbaar omdat de client-side javascript niet werkt.
+
+![Screenshot 2023-04-05 at 15 44 25](https://user-images.githubusercontent.com/56078226/230099321-0652bb18-1bc9-4508-9a23-c6a49ec527bf.png)
+
+## CSS Toepassing
+Voor sommige gebruikers kan het zo zijn dat ook de CSS heel langzaam laadt door traag internet, een trage telefoon/laptop of een hele oude browser. Dan is de content nog steeds beschikbaar voor mensen om te zien minus de styling uiteraard.
+
+- Zonder CSS
+<img width="700" alt="Screenshot 2023-04-05 at 00 03 03" src="https://user-images.githubusercontent.com/56078226/230100569-b3ed0efe-b591-44ce-a4a7-f1714240418c.png">
+
+- Met CSS
+</br>
+
+<img width="700" alt="Screenshot 2023-04-05 at 00 03 19" src="https://user-images.githubusercontent.com/56078226/230100596-84e8aa47-bdaa-4647-a03d-a9145f6bba35.png">
